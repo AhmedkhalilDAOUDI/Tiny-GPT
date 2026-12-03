@@ -1,0 +1,9 @@
+{
+  "training_records": 448,
+  "validation_records": 64,
+  "validation_next_bytes": 9215,
+  "uniform_bits_per_byte": 8.0,
+  "unigram_bits_per_byte": 4.326036576045351,
+  "bigram_bits_per_byte": 2.4828450975439385,
+  "note": "Synthetic same-distribution records. GPT must use the same scored positions for a fair comparison."
+}

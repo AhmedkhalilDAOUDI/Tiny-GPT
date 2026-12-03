@@ -1,0 +1,10 @@
+{
+  "validation_records": 64,
+  "scored_positions": 9215,
+  "units": "bits per byte (lower is better)",
+  "uniform": 8.0,
+  "unigram": 4.326036576045351,
+  "bigram": 2.4828450975439385,
+  "tiny_gpt": 1.8006650127164228,
+  "scope": "Same held-out synthetic template, no claim of generalization to real text"
+}

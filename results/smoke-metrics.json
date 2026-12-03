@@ -1,0 +1,19 @@
+{
+  "preset": "smoke",
+  "parameters": 634496,
+  "steps": 100,
+  "batch": 12,
+  "sequence_bytes": 64,
+  "data": "synthetic field logs",
+  "train_records": 448,
+  "validation_records": 64,
+  "validation_before": 5.577880799770355,
+  "validation_after": 0.7023250982165337,
+  "bits_per_byte_after": 1.0132409362888473,
+  "training_seconds": 1.119860399980098,
+  "bytes_per_second": 68579.97657687054,
+  "peak_allocated_gib": 0.0380549430847168,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu128",
+  "causality_check": "passed"
+}

@@ -1,0 +1,19 @@
+{
+  "preset": "50m",
+  "parameters": 49456640,
+  "steps": 12,
+  "batch": 4,
+  "sequence_bytes": 128,
+  "data": "synthetic field logs",
+  "train_records": 448,
+  "validation_records": 64,
+  "validation_before": 5.775299072265625,
+  "validation_after": 2.740147113800049,
+  "bits_per_byte_after": 3.953196652385537,
+  "training_seconds": 0.6036161000374705,
+  "bytes_per_second": 10178.654942468567,
+  "peak_allocated_gib": 0.9462838172912598,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu128",
+  "causality_check": "passed"
+}
