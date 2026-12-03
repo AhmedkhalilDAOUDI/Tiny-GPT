@@ -2,8 +2,8 @@
 <html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
-<title>Tiny GPT � Phainon</title>
-<header><div class="brand"><b>?</b><span>Tiny GPT</span><small>LOCAL LAB</small></div><button id="clear" type="button">New session</button></header>
+<title>Tiny GPT · Phainon</title>
+<header><div class="brand"><b>◆</b><span>Tiny GPT</span><small>LOCAL LAB</small></div><button id="clear" type="button">New session</button></header>
 <main>
 <section id="intro"><div class="eyebrow">PHAINON / MODEL PLAYGROUND</div><h1>What comes next?</h1><p>Try a text prefix. Your from-scratch Transformer completes it one byte at a time.</p><div class="examples">
 <button type="button" data-example="Field log. City: ">Start a field log</button>
@@ -13,7 +13,7 @@
 <section id="log" aria-label="Prompts and completions" aria-live="polite"></section>
 </main>
 <footer>
-<form id="prompt-form"><label for="prompt">Text prefix</label><div class="inputrow"><textarea id="prompt" maxlength="512" rows="2" placeholder="Field log. City: " required></textarea><button type="submit" id="send">Continue <span aria-hidden="true">?</span></button></div>
+<form id="prompt-form"><label for="prompt">Text prefix</label><div class="inputrow"><textarea id="prompt" maxlength="512" rows="2" placeholder="Field log. City: " required></textarea><button type="submit" id="send">Continue <span aria-hidden="true">↗</span></button></div>
 <details><summary>Generation settings</summary><div class="controls"><label>New bytes <input id="length" type="number" min="1" max="120" value="56"></label><label>Temperature <input id="temp" type="number" min="0" max="1.5" step="0.1" value="0.7"></label><span>0 picks the most likely byte.</span></div></details>
-<p class="note">634K toy checkpoint � 64-byte context � no conversation memory � stays on Phainon</p>
+<p class="note">634K toy checkpoint · 64-byte context · no conversation memory · stays on Phainon</p>
 </form></footer></html>

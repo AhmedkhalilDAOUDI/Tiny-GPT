@@ -6,10 +6,10 @@ provides a local, chat-style text-completion playground.
 
 ## What is included
 
-- train.py - byte encoding, causal attention, model blocks, training, and generation.
-- baseline.py and evaluate.py - frequency baselines and a fair held-out comparison.
-- chat_local.py and playground/ - a browser UI that serves the existing checkpoint on localhost.
-- results/ - the measured GPU checks and baseline comparison, using only fictional data.
+- train.py — byte encoding, causal attention, model blocks, training, and generation.
+- baseline.py and evaluate.py — frequency baselines and a fair held-out comparison.
+- chat_local.py and playground/ — a browser UI that serves the existing checkpoint on localhost.
+- results/ — the measured GPU checks and baseline comparison, using only fictional data.
 
 ## Reproduce on Windows with Python 3.11 and a CUDA-capable NVIDIA GPU
 
